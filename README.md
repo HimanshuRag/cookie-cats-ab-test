@@ -29,10 +29,21 @@ This project analyzes the results of an A/B test for the mobile puzzle game **Co
 ## Conclusion
 Moving the gate from level 30 to level 40 **decreased** 7-day retention. To maximize long-term player engagement, the gate should remain at **level 30**.
 
+## Visualizations
+
+### Distribution of Game Rounds by Version
+![Distribution of Game Rounds by Version](plots/game_rounds_dist.png)
+
+This box plot illustrates the distribution of game rounds played by players in both the control (gate at level 30) and test (gate at level 40) groups. We can observe the median and spread of game rounds for each version, helping to identify any immediate differences in player engagement.
+
+### Bootstrap Difference in 7-day Retention
+![Bootstrap Difference in 7-day Retention](plots/bootstrap_7d_diff.png)
+
+This kernel density estimate plot shows the distribution of the difference in 7-day retention between the gate_30 and gate_40 versions, obtained through bootstrapping. The red dashed line at zero helps visualize whether the difference is positive (gate_30 has higher retention) or negative (gate_40 has higher retention).
+
 ## Project Structure
 - `data/`: Contains the raw dataset.
 - `analysis.py`: Python script for data processing, statistical testing, and bootstrapping.
-- `notebooks/`: (Optional) Jupyter notebooks for exploratory analysis.
 - `plots/`: Visualizations of the results.
 
 ## How to Run
